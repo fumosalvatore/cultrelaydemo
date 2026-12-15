@@ -1,6 +1,6 @@
 # CultRelayDemo 
 
-**CultRelayDemo** è una demo app iOS sviluppata in **Swift** durante il primo challenge dell'**Apple Developer Academy** (Università degli Studi di Napoli Federico II).
+**CultRelayDemo** è una demo app iOS sviluppata in **Swift** durante la prima challenge dell'**Apple Developer Academy** (Università degli Studi di Napoli Federico II).
 
 L'applicazione è progettata per funzionare in **modalità completamente offline** su un unico dispositivo condiviso. Il tema centrale del progetto è l'esplorazione e la condivisione delle **culture del mondo**, sfruttando il formato del "passa-dispositivo" (single-device local pass-and-play/sharing) per favorire l'interazione diretta tra le persone.
 
